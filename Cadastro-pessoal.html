@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Pessoa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gradient-to-r from-purple-100 via-pink-50 to-yellow-50 min-h-screen flex items-center justify-center">
+
+  <div class="bg-white shadow-lg rounded-2xl p-8 w-full max-w-lg">
+    <h1 class="text-3xl font-bold text-center text-purple-700 mb-6">Cadastro de Pessoa</h1>
+    
+    <form action="#" method="POST" class="space-y-4">
+      <!-- Nome -->
+      <div>
+        <label for="nome" class="block text-sm font-medium text-gray-700">Nome completo</label>
+        <input type="text" id="nome" name="nome" required
+          class="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-purple-500 focus:ring-purple-500"/>
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-sm font-medium text-gray-700">E-mail</label>
+        <input type="email" id="email" name="email" required
+          class="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-purple-500 focus:ring-purple-500"/>
+      </div>
+
+      <!-- Telefone -->
+      <div>
+        <label for="telefone" class="block text-sm font-medium text-gray-700">Telefone</label>
+        <input type="tel" id="telefone" name="telefone" placeholder="(xx) xxxxx-xxxx"
+          class="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-purple-500 focus:ring-purple-500"/>
+      </div>
+
+      <!-- Idade -->
+      <div>
+        <label for="idade" class="block text-sm font-medium text-gray-700">Idade</label>
+        <input type="number" id="idade" name="idade" min="0"
+          class="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-purple-500 focus:ring-purple-500"/>
+      </div>
+
+      <!-- Gênero -->
+      <div>
+        <label class="block text-sm font-medium text-gray-700">Gênero</label>
+        <select id="genero" name="genero"
+          class="mt-1 block w-full rounded-lg border border-gray-300 p-2 focus:border-purple-500 focus:ring-purple-500">
+          <option value="">Selecione...</option>
+          <option value="feminino">Feminino</option>
+          <option value="masculino">Masculino</option>
+          <option value="outro">Outro</option>
+          <option value="nao_informar">Prefiro não informar</option>
+        </select>
+      </div>
+
+      <!-- Botão -->
+      <div class="pt-4">
+        <button type="submit" 
+          class="w-full bg-purple-600 text-white font-semibold py-2 px-4 rounded-lg shadow-md hover:bg-purple-700 transition">
+          Enviar
+        </button>
+      </div>
+    </form>
+  </div>
+
+</body>
+</html>
